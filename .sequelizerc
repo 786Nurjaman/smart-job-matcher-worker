@@ -1,0 +1,8 @@
+const path = require('path');
+
+module.exports = {
+  'config': path.resolve(__dirname, 'src/core/database/migration.config.ts'),
+  'models-path': path.resolve(__dirname, 'src/core/database/entities'),
+  'seeders-path': path.resolve(__dirname, 'src/core/database/seeders'),
+  'migrations-path': path.resolve(__dirname, 'src/core/database/migrations'),
+};
